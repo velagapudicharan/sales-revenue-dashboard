@@ -1,0 +1,16 @@
+date,product,category,region,sales,revenue
+2026-01-05,Laptop A,Electronics,North,12,14400
+2026-01-08,Phone X,Electronics,South,25,18750
+2026-01-15,Desk Pro,Furniture,West,18,9900
+2026-02-03,Laptop A,Electronics,East,15,18000
+2026-02-10,Chair Flex,Furniture,North,30,7500
+2026-02-20,Headset Z,Accessories,South,40,6000
+2026-03-01,Phone X,Electronics,West,22,16500
+2026-03-09,Mouse Lite,Accessories,East,55,4125
+2026-03-18,Desk Pro,Furniture,North,10,5500
+2026-04-02,Laptop A,Electronics,South,20,24000
+2026-04-11,Chair Flex,Furniture,West,35,8750
+2026-04-21,Headset Z,Accessories,East,28,4200
+2026-05-04,Phone X,Electronics,North,27,20250
+2026-05-13,Mouse Lite,Accessories,South,60,4500
+2026-05-22,Desk Pro,Furniture,East,14,7700
